@@ -4,7 +4,9 @@ Robot-In-The-Loop (RITL)
 
 <p align="center">
 <picture>
-    <img src="./assets/pipe-amber-neutral.svg" height="50">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipe-amber-neutral-light.svg" height="40">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipe-amber-neutral-dark.svg" height="40">
+  <img src="./assets/pipe-amber-neutral-light.svg" height="40" />
 </picture>
 </p>
 
